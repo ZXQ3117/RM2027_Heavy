@@ -1,0 +1,15 @@
+.pio/
+__pycache__/
+*.py[cod]
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.log
+*.jsonl
+/coordination/
+/AGENTS.md
+/CLAUDE.md
+/code/**/*.md
+/test/**/*.md

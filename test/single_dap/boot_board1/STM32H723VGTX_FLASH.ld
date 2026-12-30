@@ -1,0 +1,1 @@
+../../../code/RM2027_Heavy/STM32H723VGTX_FLASH.ld
